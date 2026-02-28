@@ -1,0 +1,4 @@
+This is 
+ a dummy data.
+ We're learning File handling in python 
+ Let's learn python

@@ -1,0 +1,11 @@
+# relational /Comparision operators
+
+a=45
+b=23
+print('a > b  ',a>b) #a > b   True
+print('a < b  ',a<b) #a < b   False
+print('a >= b  ',a>=b) #a >= b   True
+print('a <= b  ',a<=b) #a <= b   False
+print('a != b  ',a!=b) #a != b   True
+
+ 
